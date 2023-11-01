@@ -1,1 +1,1 @@
-Welcome to the My-Phone-V.1 wiki!
+WIKI HAS BEEN MOVED TO: https://my-phone-workdesk.github.io/My-Phone-V.1/docs.html
